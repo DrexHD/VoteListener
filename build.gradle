@@ -1,7 +1,7 @@
 import org.jetbrains.changelog.Changelog
 
 plugins {
-	id 'net.fabricmc.fabric-loom' version '1.18-SNAPSHOT'
+	id 'net.fabricmc.fabric-loom' version '1.19-SNAPSHOT'
 	id 'maven-publish'
 	id "me.modmuss50.mod-publish-plugin" version "2.2.1"
 	id 'org.jetbrains.changelog' version '2.+'
@@ -34,7 +34,6 @@ dependencies {
 	runtimeOnly("org.yaml:snakeyaml:2.0")
 
 	implementation(include("eu.pb4:placeholder-api:${project.placeholder_api_version}"))
-	implementation(include("me.lucko:fabric-permissions-api:${project.fabric_permission_api_version}"))
 	compileOnly "maven.modrinth:vanish:${project.vanish_version}"
 }
 
